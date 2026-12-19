@@ -58,7 +58,7 @@ The pipeline and this API share their scraping helpers. `helping_files/helper.py
 
 ## Local setup
 
-The pinned requirements need Python 3.11 or newer.
+The pinned requirements need Python 3.11.5 or newer.
 
 ```bash
 python -m venv .venv
