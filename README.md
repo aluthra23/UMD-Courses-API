@@ -52,7 +52,7 @@ The pipeline and this API share their scraping helpers. `helping_files/helper.py
 
 ## Implementation
 
-- **Scraping:** Requests and BeautifulSoup. Every request to UMD goes through `helping_files/http_utils.fetch`, which retries timeouts, connection errors, 429s, and 5xx responses before giving up with a 503.
+- **Scraping:** Requests and BeautifulSoup. Every request to UMD goes through `helping_files/http_utils.fetch`, which retries timeouts, connection errors, pages cut off partway, 429s, and 5xx responses before giving up with a 503.
 - **API framework:** FastAPI, with responses validated by the Pydantic models in `course_classes.py`.
 - **Deployment:** Koyeb's free tier. The first request after a period of inactivity can take a while while the instance wakes up.
 
